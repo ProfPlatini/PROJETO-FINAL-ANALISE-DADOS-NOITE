@@ -22,7 +22,7 @@ CORS(app)
 def inicio():
     return jsonify({
         "Status":"API online e funcionando corretamente!",
-        "Autor":"Platini"
+        "Autor":" Luiz Platini"
     })
     
 @app.route("/prever",methods=["POST"])
